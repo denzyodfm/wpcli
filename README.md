@@ -1,0 +1,2 @@
+# wpcli
+indepth-wpcli
